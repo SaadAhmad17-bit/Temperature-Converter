@@ -1,0 +1,12 @@
+{
+  "name": "temperature-converter",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo Building temperature Converter Project....",
+    "test": "jest"
+  },
+  "author": "",
+  "license": "ISC"
+}
